@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>opfp.visuals | Performance Media</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body {
+    background:#0a0a0a;
+    color:white;
+    font-family:'Montserrat', sans-serif;
+}
+
+nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 10%;
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.85);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+nav h1 {
+    font-family:'Playfair Display', serif;
+    font-size:22px;
+    letter-spacing:3px;
+}
+
+nav ul {
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+nav a {
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+    letter-spacing:2px;
+    transition:0.3s;
+}
+
+nav a:hover {
+    color:#888;
+}
+
+.hero {
+    height:100vh;
+    background:url('rolling-shot.jpg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::after {
+    content:'';
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position:relative;
+    z-index:2;
+}
+
+.hero h2 {
+    font-family:'Playfair Display', serif;
+    font-size:60px;
+    letter-spacing:4px;
+}
+
+.hero p {
+    margin-top:20px;
+    font-size:18px;
+    letter-spacing:3px;
+    color:#ccc;
+}
+
+section {
+    padding:120px 10%;
+}
+
+.section-title {
+    text-align:center;
+    font-family:'Playfair Display', serif;
+    font-size:36px;
+    margin-bottom:70px;
+    letter-spacing:3px;
+}
+
+.portfolio-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:30px;
+}
+
+.portfolio-grid img {
+    width:100%;
+    height:400px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.portfolio-grid img:hover {
+    transform:scale(1.03);
+}
+
+.events {
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+}
+
+.event-card {
+    border:1px solid #222;
+    padding:30px;
+    margin-bottom:25px;
+    transition:0.3s;
+}
+
+.event-card:hover {
+    background:#111;
+}
+
+.contact {
+    text-align:center;
+}
+
+.contact a {
+    display:block;
+    margin:15px 0;
+    color:#ccc;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.contact a:hover {
+    color:white;
+}
+
+footer {
+    text-align:center;
+    padding:40px;
+    background:#000;
+    font-size:12px;
+    letter-spacing:2px;
+    color:#777;
+}
+
+@media(max-width:768px){
+    .hero h2 {font-size:32px;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>OPFP.VISUALS</h1>
+<ul>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<div class="hero-content">
+<h2>PERFORMANCE MEDIA</h2>
+<p>Luxury Automotive Imagery</p>
+</div>
+</div>
+
+<section id="portfolio">
+<h2 class="section-title">Portfolio</h2>
+<div class="portfolio-grid">
+<img src="rolling-shot.jpg">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+<img src="https://images.unsplash.com/photo-1493238792000-8113da705763">
+</div>
+</section>
+
+<section id="events">
+<h2 class="section-title">Upcoming Events</h2>
+<div class="events">
+
+<div class="event-card">
+<h3>BMW Sunset Cruise</h3>
+<p>March 22nd – Austin, TX</p>
+</div>
+
+<div class="event-card">
+<h3>Spring Performance Meet</h3>
+<p>April 12th – San Antonio, TX</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<div class="contact">
+<a href="mailto:opfpvisuals@gmail.com">opfpvisuals@gmail.com</a>
+<a href="https://instagram.com/Opfp.visuals" target="_blank">@Opfp.visuals</a>
+</div>
+</section>
+
+<footer>
+© 2026 OPFP.VISUALS | PERFORMANCE AUTOMOTIVE MEDIA
+</footer>
+
+</body>
+</html>
